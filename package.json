@@ -1,0 +1,21 @@
+{
+  "name": "bunnytt",
+  "version": "0.0.1",
+  "description": "Simple time tracking CLI with Bun + bun:sqlite",
+  "module": "./src/index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run src/index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "chalk": "^5.5.0",
+    "commander": "^14.0.0"
+  }
+}
